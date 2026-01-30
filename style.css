@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    background-color: #EEF4FA;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+    align-items: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+h1>span {
+    border-bottom: 4px solid #4998DB;
+}
+
+.main {
+    width: 50%;
+    padding: 16px;
+    box-shadow: 0 0 16px gray;
+    border-radius: 8px;
+    background: whitesmoke;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+}
+
+.display {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+h4 {
+    color: #4998D8;
+}
+
+p {
+    color: #3d3d3d;
+}
+
+.imgDiv {
+    width: fit-content;
+    border-radius: 50%;
+    background: #4998DB;
+}
+
+img {
+    border-radius: 50%;
+    position: relative;
+    top: 6px;
+    right: 6px;
+}
+
+.quote {
+    position: relative;
+    right: 50px;
+    top: 64px;
+    padding: 8px 6px;
+    background-color: #4998D8;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 5;
+}
+
+.quote>i {
+    color: whitesmoke;
+}
+
+i {
+    cursor: pointer;
+    font-size: x-large;
+    color: #4998D8;
+}
+
+button {
+    cursor: pointer;
+    padding: 4px 16px;
+    font-size: 1rem;
+    font-weight: 700;
+    border-radius: 8px;
+    border: 2px solid #4998DB;
+    color: #4998D8;
+    background: #EEF4FA;
+}
+
+@media (max-width: 1000px) {
+    .main {
+        width: 95%;
+    }
+
+}
